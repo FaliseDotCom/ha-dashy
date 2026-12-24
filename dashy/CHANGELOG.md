@@ -4,6 +4,10 @@ All notable changes to this app are documented here. The version number is the D
 version the app contains; see the
 [Dashy releases](https://github.com/Lissy93/dashy/releases) for changes in Dashy itself.
 
+## 4.10.8
+
+- Dashy 4.10.8. See the [Dashy releases](https://github.com/Lissy93/dashy/releases) for what changed.
+
 ## 4.10.4
 
 - Dashy 4.10.4, which can give the groups of sub-items in a section their own colours,
